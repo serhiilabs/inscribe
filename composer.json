@@ -1,0 +1,61 @@
+{
+    "name": "serhiilabs/inscribe",
+    "description": "Fluent template builder for composing text from reusable parts",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "templates", "text", "builder", "prompts", "fluent", "ai", "email", "notifications"],
+    "authors": [
+        {
+            "name": "Serhii Bondarenko",
+            "email": "serhiilabs@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "homepage": "https://github.com/serhiilabs/inscribe",
+    "support": {
+        "issues": "https://github.com/serhiilabs/inscribe/issues",
+        "source": "https://github.com/serhiilabs/inscribe"
+    },
+    "require": {
+        "php": "^8.2"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.27",
+        "orchestra/testbench": "^10.0",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SerhiiLabs\\Inscribe\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SerhiiLabs\\Inscribe\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "SerhiiLabs\\Inscribe\\InscribeServiceProvider"
+            ],
+            "aliases": {
+                "Inscribe": "SerhiiLabs\\Inscribe\\Facades\\Inscribe"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "scripts": {
+        "test": "phpunit",
+        "pint": "pint",
+        "phpstan": "phpstan analyse",
+        "lint": [
+            "@pint",
+            "@phpstan"
+        ]
+    },
+    "minimum-stability": "stable"
+}
