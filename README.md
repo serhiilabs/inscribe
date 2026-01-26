@@ -71,7 +71,7 @@ Clean, readable, and each piece is reusable.
 
 ## Requirements
 
-- PHP 8.2+
+- PHP 8.3+
 - Laravel 12.x
 
 ## Installation
