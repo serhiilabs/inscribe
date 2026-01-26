@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-01-26
+
+### Changed
+- Minimum PHP version raised to 8.3+ (PHPUnit 12 requirement)
+
+### Fixed
+- Copyright year in LICENSE updated to 2026
+
 ## [1.0.0] - 2026-01-26
 
 ### Added
@@ -27,5 +35,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - PHPStan level 8 static analysis
 - Full test coverage (220 tests)
 
-[Unreleased]: https://github.com/serhiilabs/inscribe/compare/1.0.0...HEAD
+[Unreleased]: https://github.com/serhiilabs/inscribe/compare/1.0.1...HEAD
+[1.0.1]: https://github.com/serhiilabs/inscribe/compare/1.0.0...1.0.1
 [1.0.0]: https://github.com/serhiilabs/inscribe/releases/tag/1.0.0
