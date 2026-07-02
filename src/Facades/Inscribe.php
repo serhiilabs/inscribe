@@ -6,6 +6,7 @@ namespace SerhiiLabs\Inscribe\Facades;
 
 use Illuminate\Support\Facades\Facade;
 use SerhiiLabs\Inscribe\Contracts\TemplateBuilderInterface;
+use SerhiiLabs\Inscribe\TemplateBuilder;
 
 /**
  * @method static TemplateBuilderInterface make()
@@ -15,7 +16,7 @@ use SerhiiLabs\Inscribe\Contracts\TemplateBuilderInterface;
  * @method static TemplateBuilderInterface raw(string $text, array<string, mixed> $context = [])
  * @method static string build()
  *
- * @see \SerhiiLabs\Inscribe\TemplateBuilder
+ * @see TemplateBuilder
  */
 final class Inscribe extends Facade
 {

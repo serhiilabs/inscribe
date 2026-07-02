@@ -265,7 +265,7 @@ class TemplateBuilderTest extends TestCase
 
     public function test_context_replaces_all_previous_data(): void
     {
-        $this->expectException(\SerhiiLabs\Inscribe\Exceptions\UnboundPlaceholderException::class);
+        $this->expectException(UnboundPlaceholderException::class);
 
         $this->builder
             ->make()
