@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace SerhiiLabs\Inscribe\Tests;
 
 use Orchestra\Testbench\TestCase as OrchestraTestCase;
+use SerhiiLabs\Inscribe\Facades\Inscribe;
 use SerhiiLabs\Inscribe\InscribeServiceProvider;
 
 abstract class TestCase extends OrchestraTestCase
@@ -19,7 +20,7 @@ abstract class TestCase extends OrchestraTestCase
     protected function getPackageAliases($app): array
     {
         return [
-            'Inscribe' => \SerhiiLabs\Inscribe\Facades\Inscribe::class,
+            'Inscribe' => Inscribe::class,
         ];
     }
 

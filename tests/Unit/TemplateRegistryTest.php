@@ -6,6 +6,7 @@ namespace SerhiiLabs\Inscribe\Tests\Unit;
 
 use InvalidArgumentException;
 use PHPUnit\Framework\Attributes\DataProvider;
+use PHPUnit\Framework\Attributes\WithoutErrorHandler;
 use PHPUnit\Framework\TestCase;
 use SerhiiLabs\Inscribe\Exceptions\TemplateNotFoundException;
 use SerhiiLabs\Inscribe\TemplateRegistry;
@@ -241,7 +242,7 @@ class TemplateRegistryTest extends TestCase
         }
     }
 
-    #[\PHPUnit\Framework\Attributes\WithoutErrorHandler]
+    #[WithoutErrorHandler]
     public function test_throws_when_file_exists_but_not_readable(): void
     {
         if (PHP_OS_FAMILY === 'Windows') {
